@@ -1,0 +1,10 @@
+{
+  "name": "Remix Arambha Computer Pvt. Ltd.",
+  "description": "Premium Computer, Laptop \u0026 Electronics Store in Damak, Jhapa, Nepal featuring online shop, repair service booking, warranty claims, and admin dashboard.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
